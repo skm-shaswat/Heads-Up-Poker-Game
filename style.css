@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Roboto:wght@400;500&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #0d2e1a;
+    color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.poker-table {
+    background-color: #1a4a2a;
+    border: 10px solid #5a3825;
+    border-radius: 150px;
+    width: 90vw;
+    max-width: 900px;
+    height: 60vw;
+    max-height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.5), 0 0 20px rgba(0,0,0,0.5);
+}
+
+.player-area {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.opponent-area { justify-content: center; }
+.user-area { justify-content: center; }
+
+.player-info {
+    text-align: center;
+    margin: 0 20px;
+}
+
+.chips {
+    background-color: #000;
+    color: #ffc107;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.hand {
+    display: flex;
+    gap: 10px;
+}
+
+.card {
+    background-color: #fff;
+    color: #000;
+    width: 60px;
+    height: 90px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+.card.red { color: #d90429; }
+.card.back { background-color: #5a3825; background-image: linear-gradient(135deg, #8c6d54 25%, transparent 25%, transparent 50%, #8c6d54 50%, #8c6d54 75%, transparent 75%, transparent); background-size: 20px 20px;}
+.card-value { align-self: flex-start; }
+.card-suit { align-self: center; font-size: 24px; }
+.card-value.bottom { align-self: flex-end; transform: rotate(180deg); }
+
+
+.community-area {
+    text-align: center;
+}
+
+.pot {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.community-cards {
+    display: flex;
+    gap: 10px;
+}
+
+.game-message {
+    margin-top: 15px;
+    font-size: 18px;
+    font-family: 'Merriweather', serif;
+    color: #ffc107;
+    min-height: 25px;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    font-family: 'Roboto', sans-serif;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+
+button:disabled {
+    background-color: #555;
+    color: #999;
+    cursor: not-allowed;
+}
+
+#bet-button { background-color: #4caf50; color: white; }
+#check-button { background-color: #2196f3; color: white; }
+#fold-button { background-color: #f44336; color: white; }
+#next-hand-button { background-color: #ff9800; color: white; }
+.hidden { display: none; }
